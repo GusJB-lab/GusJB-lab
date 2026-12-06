@@ -14,19 +14,18 @@ Combino **modelización estadística avanzada en R** con más de 10 años de exp
 ### 🛠️ Stack Técnico y Metodologías
 
 **Estadística, Datos y Programación**
-![R](https://shields.io)
-![RStudio](https://shields.io)
-![Quarto](https://shields.io)
-![Power BI](https://shields.io)
-![Excel](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
+[![R](https://shields.io)](https://r-project.org)
+[![RStudio](https://shields.io)](https://posit.co)
+[![Quarto](https://shields.io)](https://quarto.org)
+[![Power BI](https://shields.io)](https://microsoft.com)
+[![Git](https://shields.io)](https://git-scm.com)
+[![GitHub](https://shields.io)](https://github.com)
 
 **Calidad, Procesos y Mejora Continua**
-![Lean Six Sigma](https://shields.io)
-![SPC](https://shields.io)
-![ISO 9001 / 15189](https://shields.io)
-![BPMN](https://shields.io)
+[![Lean Six Sigma](https://shields.io)](https://asq.org)
+[![ISO 9001 / 15189](https://shields.io)](https://iso.org)
+[![BPMN](https://shields.io)](https://omg.org)
+
 
 ---
 
