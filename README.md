@@ -31,7 +31,7 @@ Combino **modelización estadística avanzada en R** con más de 10 años de exp
 ---
 
 ### 📫 Contacto
-* 💼 **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+* 💼 **LinkedIn:** [https://linkedin.com](https://linkedin/in/gustavoandresjacome/)
 * 📍 **Ubicación:** A Coruña, España
 
 
